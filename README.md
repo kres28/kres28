@@ -1,6 +1,7 @@
 # Kres Gernale
 
-  Founder of [Boostlane](https://boostlane.net), a
+  Founder of [Boostlane](https://boostlane.net)
+  ([GitHub](https://github.com/BoostlaneNet)), a
   remote Shopify agency based in Metro Manila and
   working with stores worldwide. I've been building
   on Shopify since 2019, and Boostlane is a
